@@ -1,16 +1,17 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
+
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Helmut Schweitzer | Premium IT Services</title>
-  
+
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
-  
+
   <!-- Lucide Icons -->
   <script src="https://unpkg.com/lucide@latest"></script>
-  
+
   <!-- Tailwind config matching our NextJS dark theme -->
   <script>
     tailwind.config = {
@@ -21,14 +22,23 @@
       }
     }
   </script>
-  
+
   <style>
-    body { background-color: #09090b; color: #f8fafc; overflow-x: hidden; }
+    body {
+      background-color: #09090b;
+      color: #f8fafc;
+      overflow-x: hidden;
+    }
+
     /* Selection */
-    ::selection { background-color: rgba(16, 185, 129, 0.3); color: white; }
+    ::selection {
+      background-color: rgba(16, 185, 129, 0.3);
+      color: white;
+    }
   </style>
 
 </head>
+
 <body class="antialiased selection:bg-emerald-500/30">
 
   <!-- Header / Navbar -->
@@ -38,11 +48,12 @@
         H<span class="text-emerald-500">.</span>S
       </a>
       <div class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-300">
-        <a href="#services" class="hover:text-white transition-colors">Services</a>
-        <a href="#projects" class="hover:text-white transition-colors">Projects</a>
-        <a href="#about" class="hover:text-white transition-colors">About</a>
-        <a href="#contact" class="px-5 py-2.5 bg-white/10 border border-white/10 rounded-full hover:bg-white/20 hover:text-white transition-colors text-white">
-          Contact
+        <a href="#services" class="hover:text-white transition-colors">Servicios</a>
+        <a href="#projects" class="hover:text-white transition-colors">Proyectos</a>
+        <a href="#about" class="hover:text-white transition-colors">Sobre mí</a>
+        <a href="#contact"
+          class="px-5 py-2.5 bg-white/10 border border-white/10 rounded-full hover:bg-white/20 hover:text-white transition-colors text-white">
+          Contacto
         </a>
       </div>
     </div>
@@ -52,28 +63,33 @@
   <div id="hero-container" class="relative w-full" style="height: 400vh;">
     <div class="sticky top-0 w-full h-screen overflow-hidden bg-black flex items-center justify-center">
       <canvas id="hero-canvas" class="w-full h-full object-cover opacity-60"></canvas>
-      
+
       <!-- Overlay Content -->
       <div class="absolute inset-0 flex flex-col justify-center items-center pointer-events-none z-10 px-6">
-        <div id="hero-main-text" class="max-w-4xl w-full mx-auto text-center space-y-6 opacity-0 translate-y-8 pointer-events-none transition-all duration-700 ease-out">
+        <div id="hero-main-text"
+          class="max-w-4xl w-full mx-auto text-center space-y-6 opacity-0 translate-y-8 pointer-events-none transition-all duration-700 ease-out">
           <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight text-white drop-shadow-xl translate-y-[-10vh]">
             Helmut<br class="md:hidden" /><span class="text-emerald-400">.</span>Schweitzer
           </h1>
           <p class="text-xl md:text-2xl text-gray-200 font-light max-w-2xl mx-auto drop-shadow-md pb-4">
-            Premium IT Services. Building digital tools that drive sales and scale your business.
+            Desarrollador Backend Python · IA · Automatización
           </p>
           <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mt-8">
-            <a href="#services" class="px-8 py-4 w-full sm:w-auto bg-emerald-500 hover:bg-emerald-400 text-black font-semibold rounded-full transition-all hover:scale-105 shadow-[0_0_20px_rgba(16,185,129,0.3)] text-lg">
-              Explore Services
+            <a href="#services"
+              class="px-8 py-4 w-full sm:w-auto bg-emerald-500 hover:bg-emerald-400 text-black font-semibold rounded-full transition-all hover:scale-105 shadow-[0_0_20px_rgba(16,185,129,0.3)] text-lg">
+              Explorar Servicios
             </a>
             <!-- WhatsApp button direct generic -->
-            <a href="https://wa.me/1234567890?text=Hi%20Helmut,%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" class="px-8 py-4 w-full sm:w-auto bg-white/10 hover:bg-white/20 backdrop-blur-md text-white font-semibold rounded-full transition-all border border-white/10 flex justify-center items-center gap-2 text-lg">
-              <i data-lucide="message-circle" class="w-5 h-5"></i> Let's Talk
+            <a href="https://wa.me/56982168800?text=Hola%20Helmut,%20me%20gustar%C3%ADa%20cotizar%20un%20proyecto."
+              target="_blank"
+              class="px-8 py-4 w-full sm:w-auto bg-white/10 hover:bg-white/20 backdrop-blur-md text-white font-semibold rounded-full transition-all border border-white/10 flex justify-center items-center gap-2 text-lg">
+              <i data-lucide="message-circle" class="w-5 h-5"></i> Cotiza tu proyecto
             </a>
           </div>
         </div>
 
-        <div id="scroll-indicator" class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 animate-bounce transition-opacity duration-700 opacity-70">
+        <div id="scroll-indicator"
+          class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 animate-bounce transition-opacity duration-700 opacity-70">
           <span class="text-sm font-medium tracking-widest uppercase text-emerald-400">Scroll</span>
           <div class="w-px h-12 bg-gradient-to-b from-emerald-400 to-transparent"></div>
         </div>
@@ -84,11 +100,12 @@
   <!-- Services Section -->
   <section id="services" class="py-32 px-6 max-w-7xl mx-auto relative z-10 bg-[#09090b]">
     <div class="text-center mb-20 space-y-4">
-      <h2 class="text-emerald-500 font-semibold tracking-widest uppercase text-sm">Expertise</h2>
-      <h3 class="text-4xl md:text-5xl font-bold tracking-tight">Services & Solutions</h3>
-      <p class="text-gray-400 max-w-2xl mx-auto text-lg">High-performance technical building blocks tailored for your business needs.</p>
+      <h2 class="text-emerald-500 font-semibold tracking-widest uppercase text-sm">Mis Servicios</h2>
+      <h3 class="text-4xl md:text-5xl font-bold tracking-tight">Qué puedo hacer por ti</h3>
+      <p class="text-gray-400 max-w-2xl mx-auto text-lg">Bloques técnicos de alto rendimiento para las necesidades de tu
+        negocio.</p>
     </div>
-    
+
     <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6" id="services-grid">
       <!-- Injected via JS to make dynamic deep linking easy -->
     </div>
@@ -97,8 +114,8 @@
   <!-- Projects Section -->
   <section id="projects" class="py-32 px-6 max-w-7xl mx-auto border-t border-zinc-900">
     <div class="mb-20 space-y-4">
-      <h2 class="text-emerald-500 font-semibold tracking-widest uppercase text-sm">Portfolio</h2>
-      <h3 class="text-4xl md:text-5xl font-bold tracking-tight">Featured Work</h3>
+      <h2 class="text-emerald-500 font-semibold tracking-widest uppercase text-sm">Portafolio</h2>
+      <h3 class="text-4xl md:text-5xl font-bold tracking-tight">Lo que he construido</h3>
     </div>
 
     <div class="grid md:grid-cols-2 gap-8" id="projects-grid">
@@ -110,42 +127,43 @@
   <section id="about" class="py-32 px-6 bg-zinc-900">
     <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center">
       <div>
-        <h2 class="text-emerald-500 font-semibold tracking-widest uppercase text-sm mb-4">About Me</h2>
-        <h3 class="text-4xl md:text-5xl font-bold tracking-tight mb-8">Engineering <br/>Digital Growth</h3>
+        <h2 class="text-emerald-500 font-semibold tracking-widest uppercase text-sm mb-4">Sobre Mí</h2>
+        <h3 class="text-4xl md:text-5xl font-bold tracking-tight mb-8">Estrategia y <br />Crecimiento Digital</h3>
         <p class="text-gray-400 text-lg leading-relaxed mb-6">
-          With years of experience building everything from lightweight landing pages to complex corporate infrastructure, I integrate cutting-edge tech with solid business logic.
+          Desarrollador Backend Python con experiencia en APIs REST, integración de LLMs y sistemas de automatización.
+          He construido y desplegado proyectos full-stack en producción integrando IA (Claude, GPT-4o, Gemini), OAuth
+          con APIs externas y arquitecturas multi-agente.
         </p>
         <p class="text-gray-400 text-lg leading-relaxed">
-          My goal is simple: Create IT tools that increase your productivity and serve directly as sales engines. Fast, scalable, and extremely reliable.
+          Basado en Chillán, Chile. Disponible para proyectos remotos y presenciales. Bilingüe español (nativo) e inglés
+          (C1).
         </p>
       </div>
-      <div class="relative aspect-square rounded-full border border-zinc-800 overflow-hidden bg-zinc-950 flex items-center justify-center p-12">
-          <!-- Text based logo instead of image -->
-          <div class="text-center">
-            <span class="text-9xl font-black text-zinc-800/50">H.S</span>
-          </div>
+      <div
+        class="relative aspect-square rounded-full border border-zinc-800 overflow-hidden bg-zinc-950 flex items-center justify-center p-12">
+        <!-- Text based logo instead of image -->
+        <div class="text-center">
+          <span class="text-9xl font-black text-zinc-800/50">H.S</span>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- Contact Section -->
   <section id="contact" class="py-32 px-6 max-w-4xl mx-auto text-center">
-    <h2 class="text-5xl font-bold tracking-tight mb-8">Ready to start?</h2>
+    <h2 class="text-5xl font-bold tracking-tight mb-8">¿Tienes un proyecto?</h2>
     <p class="text-xl text-gray-400 mb-12">
-      Drop me a message on WhatsApp or send an email to discuss the technical requirements of your next big project.
+      Respondo por WhatsApp en minutos. Cuéntame tu idea o escríbeme para conversar los requerimientos técnicos de tu
+      próximo proyecto.
     </p>
     <div class="flex flex-col sm:flex-row items-center justify-center gap-6">
-      <a 
-        href="https://wa.me/1234567890" target="_blank" 
-        class="flex items-center gap-3 px-8 py-4 bg-emerald-500 hover:bg-emerald-400 text-black font-semibold rounded-full transition-colors w-full sm:w-auto justify-center text-lg"
-      >
-        <i data-lucide="message-circle"></i> Chat on WhatsApp
+      <a href="https://wa.me/56982168800" target="_blank"
+        class="flex items-center gap-3 px-8 py-4 bg-emerald-500 hover:bg-emerald-400 text-black font-semibold rounded-full transition-colors w-full sm:w-auto justify-center text-lg">
+        <i data-lucide="message-circle"></i> Chat en WhatsApp
       </a>
-      <a 
-        href="mailto:contact@helmut-schweitzer.dev"
-        class="flex items-center gap-3 px-8 py-4 bg-zinc-800 hover:bg-zinc-700 text-white font-semibold rounded-full transition-colors border border-zinc-700 w-full sm:w-auto justify-center text-lg"
-      >
-        <i data-lucide="mail"></i> Send an Email
+      <a href="mailto:helmut.schwietzerg@gmail.com"
+        class="flex items-center gap-3 px-8 py-4 bg-zinc-800 hover:bg-zinc-700 text-white font-semibold rounded-full transition-colors border border-zinc-700 w-full sm:w-auto justify-center text-lg">
+        <i data-lucide="mail"></i> Enviar Correo
       </a>
     </div>
   </section>
@@ -153,44 +171,42 @@
   <!-- Footer -->
   <footer class="border-t border-zinc-900 py-12 px-6 text-center text-gray-500 text-sm">
     <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
-      <p>© 2026 Helmut Schweitzer. All rights reserved.</p>
+      <p>© 2026 Helmut Schweitzer. Todos los derechos reservados.</p>
       <div class="flex items-center gap-6">
-        <a href="#" class="hover:text-white transition-colors">LinkedIn</a>
-        <a href="#" class="hover:text-white transition-colors">GitHub</a>
-        <a href="#" class="hover:text-white transition-colors">Twitter</a>
+        <a href="https://www.linkedin.com/feed/" target="_blank" class="hover:text-white transition-colors">LinkedIn</a>
+        <a href="https://github.com/Helmutdo" target="_blank" class="hover:text-white transition-colors">GitHub</a>
       </div>
     </div>
   </footer>
 
   <!-- Floating WA CTA -->
-  <a 
-    href="https://wa.me/1234567890" 
-    target="_blank" 
-    class="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-lg hover:scale-110 shadow-[#25D366]/30 transition-all group flex items-center gap-3"
-  >
+  <a href="https://wa.me/56982168800" target="_blank"
+    class="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-lg hover:scale-110 shadow-[#25D366]/30 transition-all group flex items-center gap-3">
     <i data-lucide="message-circle"></i>
-    <span class="max-w-0 overflow-hidden whitespace-nowrap group-hover:max-w-xs transition-all duration-300 ease-in-out font-medium">
+    <span
+      class="max-w-0 overflow-hidden whitespace-nowrap group-hover:max-w-xs transition-all duration-300 ease-in-out font-medium">
       Habla conmigo
     </span>
   </a>
 
   <!-- Custom Scripts -->
   <script>
-    const waNumber = '1234567890'; // Tus configuraciones
-    
+    const waNumber = '56982168800'; // Tus configuraciones
+
     // Services Config
     const services = [
-      { id: 'web', icon: 'globe', title: "Web Development", desc: "Fast, SEO-optimized, and aesthetically pleasing websites." },
-      { id: 'mobile', icon: 'smartphone', title: "Mobile Apps", desc: "Cross-platform mobile experiences for iOS and Android." },
-      { id: 'db', icon: 'database', title: "Backend Systems", desc: "Robust databases and APIs as a solid foundation." },
-      { id: 'cloud', icon: 'server', title: "Cloud Architecture", desc: "Scalable deployments on AWS/GCP to guarantee maximum uptime." },
-      { id: 'code', icon: 'code-2', title: "Custom Software", desc: "Bespoke tools to automate your specific workflow." }
+      { id: 'landing', icon: 'globe', title: "Landing Pages & Sitios Web", desc: "Sitios modernos, rápidos y con efecto WOW. Diseño a medida para tu negocio. Desde $150 USD." },
+      { id: 'automation', icon: 'zap', title: "Automatizaciones", desc: "Bots, workflows y pipelines que ahorran tiempo y dinero. WhatsApp, emails, APIs. Desde $300 USD." },
+      { id: 'dev', icon: 'code-2', title: "Desarrollo de Software", desc: "Backends, APIs REST y sistemas a medida. Python, FastAPI, PostgreSQL." },
+      { id: 'consulting', icon: 'brain', title: "Consultoría TI", desc: "Diagnóstico tecnológico para tu empresa. Plan de acción concreto y priorizado. Desde $100 USD." },
+      { id: 'ai', icon: 'bot', title: "Integración de IA", desc: "Agrega Claude, GPT o Gemini a tu negocio. Chatbots, resumen de docs y más." },
+      { id: 'mentoring', icon: 'book-open', title: "Clases & Mentorías", desc: "Python, IA y programación desde cero o nivel avanzado. Online o presencial Chillán. Desde $50 USD/hr." }
     ];
 
     const servicesGrid = document.getElementById('services-grid');
     services.forEach(srv => {
       let waLink = `https://wa.me/${waNumber}?text=Hello%20Helmut!%20I%20am%20interested%20in%20your%20${encodeURIComponent(srv.title)}%20service.`;
-      
+
       servicesGrid.innerHTML += `
         <div class="group p-8 rounded-3xl bg-zinc-900 border border-zinc-800 hover:border-emerald-500/50 hover:bg-zinc-800/50 transition-all">
           <div class="h-14 w-14 rounded-2xl bg-zinc-800 flex items-center justify-center text-emerald-400 mb-6 group-hover:scale-110 transition-transform">
@@ -207,10 +223,10 @@
 
     // Projects Config
     const projects = [
-      { tag: "Fintech", title: "Crypto Tracker", bg: "from-indigo-900 to-zinc-900" },
-      { tag: "E-Commerce", title: "Premium Ride Gear", bg: "from-emerald-900 to-zinc-900" },
-      { tag: "Health", title: "SaludOnDemand", bg: "from-cyan-900 to-zinc-900" },
-      { tag: "Enterprise", title: "Fraud Detection", bg: "from-rose-900 to-zinc-900" }
+      { tag: "Plataforma IA", title: "AI-Coach", bg: "from-indigo-900 to-zinc-900" },
+      { tag: "Agentes SRE", title: "SRE Agéntico", bg: "from-emerald-900 to-zinc-900" },
+      { tag: "Pipeline IA", title: "Motor Detección Fraude", bg: "from-rose-900 to-zinc-900" },
+      { tag: "Cyberseguridad", title: "Mini SOC", bg: "from-cyan-900 to-zinc-900" }
     ];
 
     const projectsGrid = document.getElementById('projects-grid');
@@ -250,7 +266,7 @@
       const scale = Math.max(canvas.width / img.width, canvas.height / img.height);
       const x = (canvas.width / 2) - (img.width / 2) * scale;
       const y = (canvas.height / 2) - (img.height / 2) * scale;
-      
+
       ctx.clearRect(0, 0, canvas.width, canvas.height);
       ctx.drawImage(img, x, y, img.width * scale, img.height * scale);
     }
@@ -271,17 +287,17 @@
       const rect = container.getBoundingClientRect();
       const maxY = container.scrollHeight - window.innerHeight;
       let distTop = -rect.top;
-      
+
       let progress = distTop / maxY;
       progress = Math.max(0, Math.min(1, progress));
-      
+
       let frameIndex = Math.floor(progress * (TOTAL_FRAMES - 1)) + 1;
       requestAnimationFrame(() => drawFrame(frameIndex));
 
       // Control content visibility
       const heroText = document.getElementById('hero-main-text');
       const scrollIndicator = document.getElementById('scroll-indicator');
-      
+
       if (progress >= 0.9) {
         heroText.classList.remove('opacity-0', 'translate-y-8', 'pointer-events-none');
         heroText.classList.add('opacity-100', 'translate-y-0', 'pointer-events-auto');
@@ -304,10 +320,11 @@
       drawFrame(1);
       handleScroll();
     });
-    
+
     // Set initial state
     handleScroll();
 
   </script>
 </body>
+
 </html>
