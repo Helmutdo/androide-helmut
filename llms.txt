@@ -1,0 +1,31 @@
+# Helmut Schweitzer
+
+> Backend Python developer specializing in REST APIs, AI/LLM integration, and automation systems. Based in Chillán, Chile. Available for remote and on-site projects. Bilingual: Spanish (native), English (C1).
+
+## Services
+
+- Landing Pages & Websites: Custom modern sites with high performance design. From $150 USD.
+- Automation: Bots, workflows and pipelines for WhatsApp, email, and APIs. From $300 USD.
+- Software Development: Backends, REST APIs, and custom systems using Python, FastAPI, PostgreSQL.
+- IT Consulting: Technology diagnosis and prioritized action plan for businesses. From $100 USD.
+- AI Integration: Add Claude, GPT, or Gemini to your business — chatbots, document summarization, and more.
+- Classes & Mentoring: Python, AI, and programming from beginner to advanced. Online or in-person (Chillán). From $50 USD/hr.
+
+## Projects
+
+- AI-Coach: Sports analytics platform with AI. Integrates Garmin + Strava OAuth 2.0. LLM coach with 30 days of context. Stack: FastAPI, Next.js 14, PostgreSQL, Docker, OpenRouter.
+- SRE Agéntico (SoftServe Hackathon 2026): Autonomous incident response agent. Multimodal ingestion, LLM triage, severity scoring, and automatic ticket creation. Stack: FastAPI, Next.js, PostgreSQL, Docker, LangChain.
+- Motor de Detección de Fraude (Reply AI Challenge 2026): Multi-agent pipeline with 3 parallel agents: GPS impossibility, behavioral anomalies, and NLP phishing detection. Stack: Python, LangChain, OpenRouter, Langfuse.
+- Mini SOC (2025): SSH brute-force attack detection. Real-time dashboard with geolocation of attacking IPs. Stack: FastAPI, SQLite, Python.
+
+## Technical Stack
+
+Python, FastAPI, Next.js, TypeScript, React, PostgreSQL, Docker, AWS, Claude AI, GPT, Gemini, LangChain, SQLAlchemy, TailwindCSS, Git, Linux.
+
+## Contact
+
+- WhatsApp: https://wa.me/56982168800
+- Email: helmut.schweitzerg@gmail.com
+- LinkedIn: https://www.linkedin.com/in/helmut-schweitzerg/
+- GitHub: https://github.com/Helmutdo
+- Location: Chillán, Chile

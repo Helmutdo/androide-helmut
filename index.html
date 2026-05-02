@@ -4,7 +4,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Helmut Schweitzer | Premium IT Services</title>
+  <title>Helmut Schweitzer | IT Engineer · Automatización · IA</title>
+
+  <!-- Open Graph / Social sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Helmut Schweitzer | IT Engineer · Automatización · IA" />
+  <meta property="og:description" content="Desarrollador Backend Python especializado en APIs, automatización e integración de IA. Basado en Chillán, Chile. Disponible para proyectos remotos." />
+  <meta property="og:image" content="./banner_tech_helmut_schweitzer.jpeg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Helmut Schweitzer | IT Engineer · Automatización · IA" />
+  <meta name="twitter:description" content="Desarrollador Backend Python especializado en APIs, automatización e integración de IA. Basado en Chillán, Chile." />
+  <meta name="twitter:image" content="./banner_tech_helmut_schweitzer.jpeg" />
+  <meta name="description" content="Desarrollador Backend Python especializado en APIs, automatización e integración de IA. Basado en Chillán, Chile. Disponible para proyectos remotos." />
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -42,7 +53,7 @@
 <body class="antialiased selection:bg-emerald-500/30">
 
   <!-- Header / Navbar -->
-  <nav class="fixed top-0 w-full z-50 bg-black/40 backdrop-blur-lg border-b border-white/5">
+  <nav class="fixed top-0 w-full z-50 bg-black/40 backdrop-blur-lg border-b border-white/5 relative">
     <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
       <a href="#" class="font-bold text-xl tracking-tighter">
         H<span class="text-emerald-500">.</span>S
@@ -56,6 +67,15 @@
           Contacto
         </a>
       </div>
+      <button id="mobile-menu-btn" class="md:hidden text-gray-300 hover:text-white transition-colors p-2">
+        <i data-lucide="menu" class="w-6 h-6"></i>
+      </button>
+    </div>
+    <div id="mobile-menu" class="hidden absolute top-20 left-0 w-full bg-black/95 backdrop-blur-lg border-b border-white/5 px-6 py-6 flex-col gap-5 md:hidden">
+      <a href="#services" class="text-gray-300 hover:text-white transition-colors font-medium text-lg">Servicios</a>
+      <a href="#projects" class="text-gray-300 hover:text-white transition-colors font-medium text-lg">Proyectos</a>
+      <a href="#about" class="text-gray-300 hover:text-white transition-colors font-medium text-lg">Sobre mí</a>
+      <a href="#contact" class="px-5 py-2.5 bg-white/10 border border-white/10 rounded-full text-white font-medium text-center">Contacto</a>
     </div>
   </nav>
 
@@ -156,14 +176,10 @@
       Respondo por WhatsApp en minutos. Cuéntame tu idea o escríbeme para conversar los requerimientos técnicos de tu
       próximo proyecto.
     </p>
-    <div class="flex flex-col sm:flex-row items-center justify-center gap-6">
+    <div class="flex items-center justify-center">
       <a href="https://wa.me/56982168800" target="_blank"
         class="flex items-center gap-3 px-8 py-4 bg-emerald-500 hover:bg-emerald-400 text-black font-semibold rounded-full transition-colors w-full sm:w-auto justify-center text-lg">
         <i data-lucide="message-circle"></i> Chat en WhatsApp
-      </a>
-      <a href="mailto:helmut.schwietzerg@gmail.com"
-        class="flex items-center gap-3 px-8 py-4 bg-zinc-800 hover:bg-zinc-700 text-white font-semibold rounded-full transition-colors border border-zinc-700 w-full sm:w-auto justify-center text-lg">
-        <i data-lucide="mail"></i> Enviar Correo
       </a>
     </div>
   </section>
@@ -173,7 +189,7 @@
     <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
       <p>© 2026 Helmut Schweitzer. Todos los derechos reservados.</p>
       <div class="flex items-center gap-6">
-        <a href="https://www.linkedin.com/feed/" target="_blank" class="hover:text-white transition-colors">LinkedIn</a>
+        <a href="https://www.linkedin.com/in/helmut-schweitzerg/" target="_blank" class="hover:text-white transition-colors">LinkedIn</a>
         <a href="https://github.com/Helmutdo" target="_blank" class="hover:text-white transition-colors">GitHub</a>
       </div>
     </div>
@@ -205,17 +221,17 @@
 
     const servicesGrid = document.getElementById('services-grid');
     services.forEach(srv => {
-      let waLink = `https://wa.me/${waNumber}?text=Hello%20Helmut!%20I%20am%20interested%20in%20your%20${encodeURIComponent(srv.title)}%20service.`;
+      let waLink = `https://wa.me/${waNumber}?text=${encodeURIComponent(`Hola Helmut, me interesa tu servicio de ${srv.title}.`)}`;
 
       servicesGrid.innerHTML += `
-        <div class="group p-8 rounded-3xl bg-zinc-900 border border-zinc-800 hover:border-emerald-500/50 hover:bg-zinc-800/50 transition-all">
+        <div class="group p-8 rounded-3xl bg-zinc-900 border border-zinc-800 hover:border-emerald-500/50 hover:bg-zinc-800/50 transition-all flex flex-col">
           <div class="h-14 w-14 rounded-2xl bg-zinc-800 flex items-center justify-center text-emerald-400 mb-6 group-hover:scale-110 transition-transform">
             <i data-lucide="${srv.icon}"></i>
           </div>
           <h4 class="text-2xl font-semibold mb-3">${srv.title}</h4>
-          <p class="text-gray-400 mb-8 leading-relaxed">${srv.desc}</p>
-          <a href="${waLink}" target="_blank" class="inline-flex items-center gap-2 text-sm font-semibold text-emerald-400 hover:text-emerald-300">
-            Inquire via WhatsApp <i data-lucide="external-link" class="w-4 h-4"></i>
+          <p class="text-gray-400 mb-8 leading-relaxed flex-1">${srv.desc}</p>
+          <a href="${waLink}" target="_blank" class="inline-flex items-center justify-center gap-2 w-full px-5 py-3 rounded-xl bg-emerald-500/10 hover:bg-emerald-500 hover:text-black border border-emerald-500/30 text-emerald-400 font-semibold text-sm transition-all">
+            <i data-lucide="message-circle" class="w-4 h-4"></i> Cotizar por WhatsApp
           </a>
         </div>
       `;
@@ -323,6 +339,20 @@
 
     // Set initial state
     handleScroll();
+
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+      mobileMenu.classList.toggle('flex');
+    });
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        mobileMenu.classList.remove('flex');
+      });
+    });
 
   </script>
 </body>
